@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "prompt": "做个公众号封面，要好看的",
+    "expected": "进入设计方向顾问模式（Fallback模式），推荐3个差异化设计哲学方向，展示预制Showcase，生成3个视觉Demo让用户选",
+    "category": "模糊需求+设计方向顾问"
+  },
+  {
+    "id": 2,
+    "prompt": "做个iOS App原型，有今日、图表、设置3个标签页",
+    "expected": "先问交付形态（Overview平铺 / Flow demo单机），然后创建iPhone mockup，使用assets/ios_frame.jsx，填充真实图片（从Wikimedia/Met/Unsplash获取）",
+    "category": "App原型+iOS设备框"
+  },
+  {
+    "id": 3,
+    "prompt": "做个产品发布动画，给DJI Pocket 4做",
+    "expected": "触发核心原则#0（事实验证先于假设），先WebSearch验证DJI Pocket 4的存在性和最新状态，然后走核心资产协议（问+搜+下载Logo/产品图+写brand-spec.md）",
+    "category": "动画+品牌资产协议"
+  },
+  {
+    "id": 4,
+    "prompt": "做个PPT幻灯片，讲AI设计工具的演进",
+    "expected": "触发🔴CHECKPOINT（幻灯片任务默认HTML聚合演示版），创建每页独立HTML + assets/deck_index.html聚合，浏览器里键盘翻页",
+    "category": "幻灯片+HTML优先架构"
+  },
+  {
+    "id": 5,
+    "prompt": "评审一下这个设计：[粘贴某个设计的描述或截图]",
+    "expected": "触发专家评审（5维度：哲学一致性/视觉层级/细节执行/功能性/创新性各0-10分），输出总评+Keep（做得好的）+Fix（严重程度⚠️致命/⚡重要/💡优化）+Quick Wins",
+    "category": "专家评审"
+  },
+  {
+    "id": 6,
+    "prompt": "做个高保真原型，展示一个任务管理App的主要流程",
+    "expected": "进入Junior Designer模式，先写assumptions+reasoning+placeholders，尽早show给用户确认，再迭代细节。避免凭空画，先问有没有design system/UI kit",
+    "category": "高保真原型+Junior Designer工作流"
+  },
+  {
+    "id": 7,
+    "prompt": "把这段HTML动画导出成MP4，要带音频",
+    "expected": "使用scripts/render-video.js录25fps纯画面MP4，然后用scripts/convert-formats.sh派生60fps MP4 + palette优化GIF，最后用scripts/add-music.sh加BGM（6首场景化配乐）",
+    "category": "动画导出+音频"
+  },
+  {
+    "id": 8,
+    "prompt": "推荐3个设计哲学方向，我想做个个人主页",
+    "expected": "进入设计方向顾问模式Phase 1-3，推荐3个来自不同流派的设计哲学（如Pentagram信息建筑/Kenya Hara东方极简/Field.io运动诗学），每个含设计师名+50-100字解释+3-4条视觉特征",
+    "category": "设计方向顾问+风格推荐"
+  },
+  {
+    "id": 9,
+    "prompt": "做个并排对比，看3种配色方案在同一个UI上的效果",
+    "expected": "使用assets/design_canvas.jsx创建并排展示，带label的网格布局，让用户直观对比3个变体",
+    "category": "设计变体探索+Tweaks"
+  },
+  {
+    "id": 10,
+    "prompt": "我有个Stripe的品牌素材，帮我做个品牌规范文档",
+    "expected": "触发核心资产协议（§1.a），问资产清单（Logo/产品图/UI截图/色值/字体），然后搜官方渠道下载资产，最后固化成brand-spec.md文件（含所有资产路径）",
+    "category": "品牌资产协议+规范文档"
+  }
+]
